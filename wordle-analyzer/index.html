@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordle Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Wordle Analyzer</h1>
+  <form id="form" autocomplete="off">
+    <label>Hidden word
+      <input id="answer" maxlength="5" placeholder="hedge" spellcheck="false" autocapitalize="none" autocorrect="off">
+    </label>
+    <label class="wide">Your guesses, in order
+      <input id="guesses" placeholder="crane split whore fudge hedge" spellcheck="false" autocapitalize="none" autocorrect="off">
+    </label>
+    <button id="go">Analyze</button>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="results" hidden>
+    <div class="summary"><h2 id="result"></h2><div id="average" class="scores"></div></div>
+    <ol id="list"></ol>
+    <p class="legend">Smart: 100 is the best guess available, whatever the hidden word was. Luck: 50 is an average result for that guess.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
