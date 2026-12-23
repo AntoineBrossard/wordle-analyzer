@@ -1,7 +1,7 @@
 :root { color-scheme: dark; --bg: #121213; --line: #3a3a3c; --muted: #a9a9ad; --green: #538d4e; --yellow: #b59f3b; --luck: #6f9fd8; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: #f4f4f5; font: 16px/1.45 "Helvetica Neue", Arial, sans-serif; }
-main { max-width: 860px; margin: 0 auto; padding: max(24px, env(safe-area-inset-top)) 20px 48px; }
+main { max-width: 860px; margin: 0 auto; padding: calc(24px + var(--discord-safe-area-inset-top, env(safe-area-inset-top, 0px))) calc(20px + var(--discord-safe-area-inset-right, env(safe-area-inset-right, 0px))) calc(48px + var(--discord-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px))) calc(20px + var(--discord-safe-area-inset-left, env(safe-area-inset-left, 0px))); }
 h1 { font-size: 24px; margin: 0 0 20px; }
 h2 { font-size: 20px; margin: 0; }
 form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
